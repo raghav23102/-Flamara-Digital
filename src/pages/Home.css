@@ -388,6 +388,7 @@
   transition: all var(--transition-normal);
   display: flex;
   flex-direction: column;
+  height: 100%;
 }
 
 .product-badge {
@@ -459,6 +460,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
   padding-top: var(--spacing-3);
   border-top: 1px solid var(--color-border);
   margin-top: auto;
