@@ -386,6 +386,8 @@
   position: relative;
   box-shadow: var(--shadow-sm);
   transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
 }
 
 .product-badge {
@@ -421,6 +423,9 @@
 
 .product-body {
   padding: var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
 }
 
 .product-category {
@@ -456,6 +461,7 @@
   justify-content: space-between;
   padding-top: var(--spacing-3);
   border-top: 1px solid var(--color-border);
+  margin-top: auto;
 }
 
 .product-price {

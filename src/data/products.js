@@ -1,4 +1,7 @@
 import coverImage from '../assets/images/product-cover.png'
+import mechCoverImage from '../assets/images/mech-cover.png'
+import aiCoverImage from '../assets/images/ai-cover.png'
+import businessCoverImage from '../assets/images/business-cover.png'
 
 export const products = [
   {
@@ -58,7 +61,7 @@ Whether you are a student beginning your journey in semiconductor engineering or
     language: 'English',
     format: 'PDF',
     level: 'Beginner → Advanced',
-    image: coverImage,
+    image: mechCoverImage,
     badge: 'New Arrival',
     description: 'Master core mechanical engineering concepts covering thermodynamics, fluid mechanics, solid mechanics, manufacturing processes, kinematics, machine design, CAD/CAM integration, and modern robotics.',
     longDescription: `Designed for mechanical engineering students, industry professionals, and technical enthusiasts, this eBook bridges the gap between theoretical principles and practical industry applications.
@@ -100,7 +103,7 @@ Explore detailed insights into material science, thermal systems, and automated 
     language: 'English',
     format: 'PDF',
     level: 'Beginner → Intermediate',
-    image: coverImage,
+    image: aiCoverImage,
     badge: 'Trending',
     description: 'Understand how Artificial Intelligence is transforming healthcare, education, daily life, and the very fabric of human society. A comprehensive guide for the non-technical forward-thinker.',
     longDescription: `As Artificial Intelligence accelerates, its impact on human life becomes more profound. This eBook cuts through the hype to provide a clear, grounded analysis of how AI is reshaping our world.
@@ -142,7 +145,7 @@ From algorithmic decision-making in personal finance to generative AI in creativ
     language: 'English',
     format: 'PDF',
     level: 'Intermediate → Advanced',
-    image: coverImage,
+    image: businessCoverImage,
     badge: 'Executive Choice',
     description: 'A strategic framework for business leaders, managers, and entrepreneurs to successfully integrate AI into their operations, scale efficiency, and drive unprecedented growth.',
     longDescription: `AI is no longer just an IT initiative—it is a core business strategy. This comprehensive guide provides executives and managers with the blueprint to transform their organizations using Artificial Intelligence.
