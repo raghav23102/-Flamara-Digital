@@ -9,7 +9,7 @@ const Navbar = ({ isDarkMode, toggleDarkMode }) => {
         <Link to="/" className="navbar-logo">
           <img src="/Flamara Digital logo.png" alt="Flamara Digital Logo" className="logo-img" />
         </Link>
-        
+
         <ul className="navbar-menu">
           <li><Link to="/">Home</Link></li>
           <li><Link to="/products">Products</Link></li>

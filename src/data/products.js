@@ -45,6 +45,48 @@ Whether you are a student beginning your journey in semiconductor engineering or
     ],
     compatibility: ['Desktop', 'Tablet', 'Mobile'],
   },
+  {
+    id: 2,
+    title: 'Mechanical Engineering: Core Concepts & Applications',
+    shortTitle: 'Mechanical Core Learning',
+    category: 'Premium eBook',
+    price: 159.99,
+    originalPrice: 189.99,
+    rating: 4.8,
+    reviews: 245,
+    students: '3,100+',
+    language: 'English',
+    format: 'PDF',
+    level: 'Beginner → Advanced',
+    image: coverImage,
+    badge: 'New Arrival',
+    description: 'Master core mechanical engineering concepts covering thermodynamics, fluid mechanics, solid mechanics, manufacturing processes, kinematics, machine design, CAD/CAM integration, and modern robotics.',
+    longDescription: `Designed for mechanical engineering students, industry professionals, and technical enthusiasts, this eBook bridges the gap between theoretical principles and practical industry applications.
+
+Explore detailed insights into material science, thermal systems, and automated manufacturing with high-quality illustrations and real-world engineering problem-solving techniques.`,
+    features: [
+      'High Quality Engineering Illustrations',
+      'Practical Real-World Examples',
+      'Beginner to Advanced Coverage',
+      'Lifetime Access',
+      'Instant Download',
+      'Mobile, Tablet & Desktop Friendly',
+      'Future Updates Included',
+    ],
+    topics: [
+      'Thermodynamics & Heat Transfer',
+      'Fluid Mechanics & Machinery',
+      'Solid Mechanics & Strength of Materials',
+      'Kinematics & Dynamics of Machines',
+      'Machine Element Design',
+      'Manufacturing Processes',
+      'Material Science & Metallurgy',
+      'CAD/CAM & CNC Machining',
+      'Robotics & Automation',
+      'Mechatronics Fundamentals',
+    ],
+    compatibility: ['Desktop', 'Tablet', 'Mobile'],
+  },
 ]
 
 export const testimonials = [
