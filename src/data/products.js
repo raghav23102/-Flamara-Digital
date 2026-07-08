@@ -1,0 +1,81 @@
+import coverImage from '../assets/images/product-cover.png'
+
+export const products = [
+  {
+    id: 1,
+    title: 'Semiconductor Engineering: From Fundamentals to Fabrication',
+    shortTitle: 'Semiconductor Engineering',
+    category: 'Premium eBook',
+    price: 179.99,
+    originalPrice: 199.99,
+    rating: 4.9,
+    reviews: 312,
+    students: '4,200+',
+    language: 'English',
+    format: 'PDF',
+    level: 'Beginner → Advanced',
+    image: coverImage,
+    badge: 'Best Seller',
+    description: 'Master semiconductor engineering through a structured learning experience covering semiconductor physics, materials, chip manufacturing, integrated circuit fabrication, CMOS technology, wafer processing, lithography, testing, packaging, and emerging semiconductor innovations.',
+    longDescription: `Designed for students, electronics engineers, hardware professionals, researchers, and technology enthusiasts, this eBook explains complex concepts in a practical and easy-to-understand manner with real-world examples and industry-focused explanations.
+
+Whether you are a student beginning your journey in semiconductor engineering or a professional looking to deepen your expertise, this comprehensive guide covers every aspect of the semiconductor lifecycle.`,
+    features: [
+      'High Quality Engineering Illustrations',
+      'Practical Real-World Examples',
+      'Beginner to Advanced Coverage',
+      'Lifetime Access',
+      'Instant Download',
+      'Mobile, Tablet & Desktop Friendly',
+      'Future Updates Included',
+    ],
+    topics: [
+      'Semiconductor Physics',
+      'Atomic Structure & Silicon Materials',
+      'Crystal Growth & Wafer Manufacturing',
+      'Oxidation & Diffusion',
+      'Photolithography',
+      'Thin Film Deposition & Etching',
+      'Ion Implantation',
+      'CMOS Fabrication & MOSFET Design',
+      'IC Manufacturing & Packaging',
+      'Testing & Yield Analysis',
+      'VLSI Basics',
+      'AI Chips & Future Semiconductor Technologies',
+    ],
+    compatibility: ['Desktop', 'Tablet', 'Mobile'],
+  },
+]
+
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Arjun Sharma',
+    role: 'Electronics Engineering Student, IIT Delhi',
+    avatar: 'AS',
+    rating: 5,
+    review: 'This eBook is absolutely exceptional. The way complex semiconductor physics concepts are broken down into digestible sections is remarkable. I used it to prepare for my VLSI exam and the results were outstanding.',
+    verified: true,
+    date: 'March 2025',
+  },
+  {
+    id: 2,
+    name: 'Priya Nair',
+    role: 'Hardware Engineer, Intel India',
+    avatar: 'PN',
+    rating: 5,
+    review: 'As a professional working in the industry, I still found tremendous value in this book. The chapters on advanced semiconductor nodes and AI chips are particularly well-researched and reflect the latest industry trends.',
+    verified: true,
+    date: 'January 2025',
+  },
+  {
+    id: 3,
+    name: 'Rahul Verma',
+    role: 'VLSI Design Researcher',
+    avatar: 'RV',
+    rating: 5,
+    review: 'A publisher-quality textbook at a fraction of the cost. The illustrations and engineering diagrams are first-class. Flamara Digital has set a new standard for digital educational content.',
+    verified: true,
+    date: 'April 2025',
+  },
+]

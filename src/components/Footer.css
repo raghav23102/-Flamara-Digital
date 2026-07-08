@@ -1,0 +1,130 @@
+.footer {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--spacing-8);
+  margin-top: var(--spacing-12);
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: var(--spacing-6);
+  margin-bottom: var(--spacing-8);
+}
+
+.footer-brand .logo-icon {
+  width: 48px;
+  height: 48px;
+  font-size: 1.75rem;
+}
+
+.social-links {
+  display: flex;
+  gap: var(--spacing-2);
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-background);
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+}
+
+.social-link:hover {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.footer-links h4 {
+  margin-bottom: var(--spacing-4);
+  font-size: var(--text-lg);
+}
+
+.footer-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.footer-links a {
+  color: var(--color-text-muted);
+}
+
+.footer-links a:hover {
+  color: var(--color-primary);
+}
+
+.footer-newsletter h4 {
+  margin-bottom: var(--spacing-2);
+  font-size: var(--text-lg);
+}
+
+.newsletter-form {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-button);
+  overflow: hidden;
+  background-color: var(--color-background);
+}
+
+.newsletter-input {
+  flex-grow: 1;
+  padding: var(--spacing-2) var(--spacing-3);
+  border: none;
+  background: transparent;
+  color: var(--color-text);
+  outline: none;
+}
+
+.newsletter-btn {
+  border-radius: 0;
+  padding: 0 var(--spacing-3);
+}
+
+.footer-bottom {
+  padding: var(--spacing-4) 0;
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.footer-logo-img {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.newsletter-note {
+  font-size: 0.75rem;
+  margin-top: var(--spacing-2);
+}
+
+.footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+}
+
+.footer-legal-links {
+  display: flex;
+  gap: var(--spacing-4);
+  font-size: 0.85rem;
+}
+
+.footer-legal-links a {
+  color: var(--color-text-muted);
+}
+
+.footer-legal-links a:hover {
+  color: var(--color-primary);
+}
